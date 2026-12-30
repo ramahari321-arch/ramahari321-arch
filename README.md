@@ -1,6 +1,8 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c1f,40:172554,75:1d4ed8,100:06b6d4&height=220&section=header&text=RAMA%20HARI&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Building%20Ideas%20Beyond%20Code&descSize=16&descAlignY=58&descColor=bae6fd" />
+  <img width="100%" src="https://github.com/ramahari321-arch/ramahari321-arch/blob/4522ff7c3177b9c84a9478385e21b61b49c0640b/assets/banner.gif" />
+
+  <br/>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Rama+Hari+%F0%9F%91%8B;AI+%26+Software+Development+Enthusiast;Curious+Mind.+Creative+Builder.+Problem+Solver.;Turning+Ideas+Into+Something+Real." />
 
